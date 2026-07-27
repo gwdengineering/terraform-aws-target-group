@@ -28,6 +28,7 @@ resource "aws_lb_target_group" "this" {
   tags = merge(
     local.default_tags,
     {
+      Name          = var.name
       resource-type = "lb-target-group"
     },
     var.additional_tags
