@@ -8,7 +8,7 @@ registered here, and no listener rule is created.
 
 ```hcl
 module "api_target_group" {
-  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-target-group.git?ref=v0.1.0"
+  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-target-group.git?ref=v0.2.0"
 
   name   = "checkout-api"
   vpc_id = "vpc-0123456789abcdef0"
@@ -32,7 +32,7 @@ With stickiness and a longer deregistration delay:
 
 ```hcl
 module "web_target_group" {
-  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-target-group.git?ref=v0.1.0"
+  source = "git::https://gitlab.com/dalziel-engineering/automation/iac/modules/aws-target-group.git?ref=v0.2.0"
 
   name   = "web"
   vpc_id = "vpc-0123456789abcdef0"
